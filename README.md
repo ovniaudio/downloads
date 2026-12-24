@@ -6,6 +6,9 @@ The simplest way to get them is **ovniaudio.com**: every product page has a down
 
 | Plug-in | Page | Runs on |
 |---|---|---|
+| **OVNI Bundle** (all of them) | ovniaudio.com/bundle | macOS · Windows (without SUPERNOVA) |
+| **TELESCOPE** | ovniaudio.com/telescope | macOS · Windows |
+| **SUPERNOVA** | ovniaudio.com/supernova | macOS |
 | **ORBIT** | ovniaudio.com/orbit | macOS · Windows |
 | **DUSTFIELD** | ovniaudio.com/dustfield | macOS · Windows |
 
