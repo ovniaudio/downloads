@@ -1,6 +1,6 @@
 # OVNI Audio: downloads
 
-Installers for the free OVNI Audio plug-ins.
+Installers for the OVNI Audio plug-ins.
 
 The simplest way to get them is **ovniaudio.com**: every product page has a download button that always points to the current version.
 
